@@ -1,0 +1,5 @@
+let
+    Source = Excel.CurrentWorkbook(){[Name="sales_representatives"]}[Content],
+    #"Set final Data Types" = Table.TransformColumnTypes(Source,{{"JoiningDate", type date}, {"SalesRepID", type text}, {"SalesRepName", type text}, {"Village", type text}, {"District", type text}, {"State", type text}, {"MobileNumber", type text}, {"Email", type text}, {"SalesRepStatus", type text}})
+in
+    #"Set final Data Types"

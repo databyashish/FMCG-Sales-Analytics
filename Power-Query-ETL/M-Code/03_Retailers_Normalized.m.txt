@@ -1,0 +1,10 @@
+let
+    Source = Retailers,
+    #"Merged city_master Table" = Table.NestedJoin(Source, {"City"}, City_Master, {"City"}, "City_Master", JoinKind.LeftOuter),
+    #"Expanded City_Master" = Table.ExpandTableColumn(#"Merged city_master Table", "City_Master", {"CityID"}, {"City_Master.CityID"}),
+    #"Added Custom" = Table.AddColumn(#"Expanded City_Master", "validation", each if [CityID] = [City_Master.CityID]
+then "valid"
+else "invalid"),
+    #"Removed Columns" = Table.RemoveColumns(#"Added Custom",{"City", "District", "State", "PinCode", "City_Master.CityID", "validation"})
+in
+    #"Removed Columns"

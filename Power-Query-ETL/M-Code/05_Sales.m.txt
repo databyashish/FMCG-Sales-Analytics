@@ -1,0 +1,41 @@
+let
+    Source = Excel.Workbook(File.Contents("C:\Users\ashis\FMCG-Sales-Analytics\Data\Raw\04_Sales_Fact_500_V1.xlsx"), null, true),
+    Sheet_Sheet = Source{[Item="Sheet",Kind="Sheet"]}[Data],
+    #"Promoted Headers" = Table.PromoteHeaders(Sheet_Sheet, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"SalesID", type text}, {"InvoiceNo", type text}, {"SalesDate", type date}, {"RetailerID", type text}, {"ProductID", type text}, {"Quantity", Int64.Type}, {"UnitSellingPrice", type number}, {"DiscountPercent", Int64.Type}, {"GSTPercent", Int64.Type}, {"SalesRepID", type text}, {"SalesAmount", type number}}),
+    #"Added GrossAmount" = Table.AddColumn(#"Changed Type", "GrossAmount", each Number.Round( [Quantity] * [UnitSellingPrice]
+, 2
+)),
+    #"Added DiscountAmount" = Table.AddColumn(#"Added GrossAmount", "DiscountAmount", each Number.Round( [GrossAmount] * ([DiscountPercent]/100)
+, 2
+)),
+    #"Added TaxableAmount" = Table.AddColumn(#"Added DiscountAmount", "TaxableAmount", each Number.Round( [GrossAmount] - [DiscountAmount]
+, 2
+)),
+    #"Added GSTAmount" = Table.AddColumn(#"Added TaxableAmount", "GSTAmount", each Number.Round([TaxableAmount] * ([GSTPercent] /100)
+,2
+)),
+    #"Added InvoiceAmount" = Table.AddColumn(#"Added GSTAmount", "InvoiceAmount", each Number.Round( [TaxableAmount] + [GSTAmount]
+, 2
+)),
+    #"Merged Products" = Table.NestedJoin(#"Added InvoiceAmount", {"ProductID"}, Products, {"ProductID"}, "Products", JoinKind.LeftOuter),
+    #"Expanded ManufacturingCost" = Table.ExpandTableColumn(#"Merged Products", "Products", {"ManufacturingCost"}, {"Products.ManufacturingCost"}),
+    #"Renamed ManufacturingCost" = Table.RenameColumns(#"Expanded ManufacturingCost",{{"Products.ManufacturingCost", "ManufacturingCost"}}),
+    #"Added CostAmount" = Table.AddColumn(#"Renamed ManufacturingCost", "CostAmount", each Number.Round( [Quantity] * [ManufacturingCost]
+, 2
+)),
+    #"Added Profit" = Table.AddColumn(#"Added CostAmount", "Profit", each Number.Round([TaxableAmount] - [CostAmount] 
+, 2
+)),
+    #"Added ProfitMargin" = Table.AddColumn(#"Added Profit", "ProfitMargin", each if [TaxableAmount] = 0 then null
+else Number.Round([Profit] / [TaxableAmount], 4)),
+    #"Added Validation Column" = Table.AddColumn(#"Added ProfitMargin", "Difference", each Number.Round( [SalesAmount] - [TaxableAmount]
+, 2
+)),
+    #"Removed Validation Column" = Table.RemoveColumns(#"Added Validation Column",{"Difference"}),
+    #"Removed SourceSalesAmount Column" = Table.RemoveColumns(#"Removed Validation Column",{"SalesAmount"}),
+    #"Renamed TaxableAmount to SalesAmount" = Table.RenameColumns(#"Removed SourceSalesAmount Column",{{"TaxableAmount", "SalesAmount"}}),
+    #"Final Changed Type" = Table.TransformColumnTypes(#"Renamed TaxableAmount to SalesAmount",{{"GrossAmount", type number}, {"DiscountAmount", type number}, {"SalesAmount", type number}, {"GSTAmount", type number}, {"InvoiceAmount", type number}, {"CostAmount", type number}, {"Profit", type number}, {"ProfitMargin", type number}}),
+    #"Reordered Columns" = Table.ReorderColumns(#"Final Changed Type",{"SalesID", "InvoiceNo", "SalesDate", "RetailerID", "SalesRepID", "ProductID", "Quantity", "UnitSellingPrice", "DiscountPercent", "GSTPercent", "GrossAmount", "DiscountAmount", "SalesAmount", "GSTAmount", "InvoiceAmount", "ManufacturingCost", "CostAmount", "Profit", "ProfitMargin"})
+in
+    #"Reordered Columns"

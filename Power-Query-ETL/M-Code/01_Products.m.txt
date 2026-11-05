@@ -1,0 +1,12 @@
+let
+    Source = Excel.Workbook(File.Contents("C:\Users\ashis\FMCG-Sales-Analytics\Data\Raw\NutriFlow_02_Products_Master_300Rows_v0.2.xlsx"), null, true),
+    tblProducts_Table = Source{[Item="tblProducts",Kind="Table"]}[Data],
+    #"Changed Type" = Table.TransformColumnTypes(tblProducts_Table,{{"ProductID", type text}, {"SKU", type text}, {"ProductName", type text}, {"Brand", type text}, {"Category", type text}, {"SubCategory", type text}, {"PackSize", Int64.Type}, {"UnitOfMeasure", type text}, {"ManufacturingCost", type number}, {"SellingPrice", type number}, {"MRP", Int64.Type}, {"GSTPercent", Int64.Type}, {"ProductStatus", type text}, {"LaunchDate", type date}, {"ShelfLifeDays", Int64.Type}, {"ManufacturingPlant", type text}}),
+    #"Removed UnitofMeasure" = Table.RemoveColumns(#"Changed Type",{"UnitOfMeasure"}),
+    #"Mapped Kolkata to PL001" = Table.ReplaceValue(#"Removed UnitofMeasure","Kolkata","PL001",Replacer.ReplaceText,{"ManufacturingPlant"}),
+    #"Mapped Patna to PL002" = Table.ReplaceValue(#"Mapped Kolkata to PL001","Patna","PL002",Replacer.ReplaceText,{"ManufacturingPlant"}),
+    #"Mapped Lucknow to PL003" = Table.ReplaceValue(#"Mapped Patna to PL002","Lucknow","PL003",Replacer.ReplaceText,{"ManufacturingPlant"}),
+    #"Rounded Off ManufacturingCost" = Table.TransformColumns(#"Mapped Lucknow to PL003",{{"ManufacturingCost", each Number.Round(_, 2), type number}}),
+    #"Set Final Data Types" = Table.TransformColumnTypes(#"Rounded Off ManufacturingCost",{{"LaunchDate", type date}, {"MRP", type number}})
+in
+    #"Set Final Data Types"

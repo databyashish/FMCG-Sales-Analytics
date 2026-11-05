@@ -1,0 +1,301 @@
+﻿ProductID,SKU,ProductName,Brand,Category,SubCategory,PackSize,ManufacturingCost,SellingPrice,MRP,GSTPercent,ProductStatus,LaunchDate,ShelfLifeDays,ManufacturingPlant
+P0001,NF-BI-MAR-50-1,Marie Biscuit 50g,Healthy Bite,Biscuit,Marie,50,10.18,14.76,16,18,Active,09-10-2023,270,PL001
+P0002,NF-BI-MAR-50-2,Marie Biscuit 50g Premium,NutriFlow,Biscuit,Marie,50,10.98,15.92,17,18,Active,15-04-2023,270,PL001
+P0003,NF-BI-MAR-80-1,Marie Biscuit 80g,Healthy Bite,Biscuit,Marie,80,20.45,29.65,32,18,Active,31-03-2023,270,PL003
+P0004,NF-BI-MAR-80-2,Marie Biscuit 80g Premium,Healthy Bite,Biscuit,Marie,80,14.42,20.91,23,18,Active,06-04-2023,270,PL002
+P0005,NF-BI-MAR-100-1,Marie Biscuit 100g,NutriFlow,Biscuit,Marie,100,20.54,29.78,32,18,Active,28-01-2023,270,PL001
+P0006,NF-BI-MAR-100-2,Marie Biscuit 100g Premium,Healthy Bite,Biscuit,Marie,100,22.01,31.91,34,18,Active,12-07-2024,270,PL001
+P0007,NF-BI-MAR-120-1,Marie Biscuit 120g,Daily Crunch,Biscuit,Marie,120,22.94,33.26,36,18,Active,12-10-2023,270,PL001
+P0008,NF-BI-MAR-120-2,Marie Biscuit 120g Premium,NutriFlow,Biscuit,Marie,120,24.69,35.8,39,18,Active,15-12-2023,270,PL001
+P0009,NF-BI-MAR-150-1,Marie Biscuit 150g,Daily Crunch,Biscuit,Marie,150,25.51,36.99,40,18,Active,11-12-2023,270,PL001
+P0010,NF-BI-MAR-150-2,Marie Biscuit 150g Premium,NutriFlow,Biscuit,Marie,150,26.66,38.66,42,18,Active,03-01-2024,270,PL001
+P0011,NF-BI-MAR-200-1,Marie Biscuit 200g,Daily Crunch,Biscuit,Marie,200,32.85,47.63,51,18,Active,14-02-2023,270,PL003
+P0012,NF-BI-MAR-200-2,Marie Biscuit 200g Premium,Healthy Bite,Biscuit,Marie,200,34.75,50.39,54,18,Active,23-01-2024,270,PL002
+P0013,NF-BI-DIG-50-1,Digestive Biscuit 50g,NutriFlow,Biscuit,Digestive,50,12.05,17.47,19,18,Active,05-10-2024,270,PL003
+P0014,NF-BI-DIG-50-2,Digestive Biscuit 50g Premium,Healthy Bite,Biscuit,Digestive,50,14.04,20.36,22,18,Active,13-03-2023,270,PL002
+P0015,NF-BI-DIG-80-1,Digestive Biscuit 80g,NutriFlow,Biscuit,Digestive,80,15.8,22.91,25,18,Active,24-10-2023,270,PL003
+P0016,NF-BI-DIG-80-2,Digestive Biscuit 80g Premium,NutriFlow,Biscuit,Digestive,80,20.27,29.39,32,18,Active,25-01-2024,270,PL001
+P0017,NF-BI-DIG-100-1,Digestive Biscuit 100g,Daily Crunch,Biscuit,Digestive,100,21.45,31.1,34,18,Active,09-01-2024,270,PL002
+P0018,NF-BI-DIG-100-2,Digestive Biscuit 100g Premium,NutriFlow,Biscuit,Digestive,100,19.49,28.26,31,18,Active,17-11-2024,270,PL002
+P0019,NF-BI-DIG-120-1,Digestive Biscuit 120g,Daily Crunch,Biscuit,Digestive,120,26.36,38.22,41,18,Active,25-10-2024,270,PL003
+P0020,NF-BI-DIG-120-2,Digestive Biscuit 120g Premium,NutriFlow,Biscuit,Digestive,120,24.24,35.15,38,18,Active,30-06-2024,270,PL003
+P0021,NF-BI-DIG-150-1,Digestive Biscuit 150g,Healthy Bite,Biscuit,Digestive,150,25.14,36.45,39,18,Active,24-01-2024,270,PL001
+P0022,NF-BI-DIG-150-2,Digestive Biscuit 150g Premium,Daily Crunch,Biscuit,Digestive,150,28.82,41.79,45,18,Active,13-08-2023,270,PL003
+P0023,NF-BI-DIG-200-1,Digestive Biscuit 200g,Healthy Bite,Biscuit,Digestive,200,36.9,53.5,58,18,Active,27-02-2023,270,PL002
+P0024,NF-BI-DIG-200-2,Digestive Biscuit 200g Premium,NutriFlow,Biscuit,Digestive,200,36.64,53.13,57,18,Active,15-02-2024,270,PL001
+P0025,NF-BI-CRE-50-1,Cream Biscuit 50g,Daily Crunch,Biscuit,Cream,50,11.48,16.65,18,18,Active,03-08-2024,270,PL001
+P0026,NF-BI-CRE-50-2,Cream Biscuit 50g Premium,Healthy Bite,Biscuit,Cream,50,11.49,16.66,18,18,Active,26-05-2024,270,PL002
+P0027,NF-BI-CRE-80-1,Cream Biscuit 80g,Daily Crunch,Biscuit,Cream,80,17.41,25.24,27,18,Active,29-09-2023,270,PL003
+P0028,NF-BI-CRE-80-2,Cream Biscuit 80g Premium,NutriFlow,Biscuit,Cream,80,19.41,28.14,30,18,Active,05-07-2024,270,PL001
+P0029,NF-BI-CRE-100-1,Cream Biscuit 100g,Daily Crunch,Biscuit,Cream,100,21.09,30.58,33,18,Active,20-08-2024,270,PL003
+P0030,NF-BI-CRE-100-2,Cream Biscuit 100g Premium,Daily Crunch,Biscuit,Cream,100,18.54,26.88,29,18,Active,22-05-2023,270,PL002
+P0031,NF-BI-CRE-120-1,Cream Biscuit 120g,Healthy Bite,Biscuit,Cream,120,20.44,29.64,32,18,Active,18-02-2023,270,PL002
+P0032,NF-BI-CRE-120-2,Cream Biscuit 120g Premium,NutriFlow,Biscuit,Cream,120,24.19,35.08,38,18,Active,27-11-2024,270,PL001
+P0033,NF-BI-CRE-150-1,Cream Biscuit 150g,Daily Crunch,Biscuit,Cream,150,24.44,35.44,38,18,Active,26-01-2024,270,PL003
+P0034,NF-BI-CRE-150-2,Cream Biscuit 150g Premium,Healthy Bite,Biscuit,Cream,150,27.7,40.16,43,18,Active,20-07-2024,270,PL002
+P0035,NF-BI-CRE-200-1,Cream Biscuit 200g,NutriFlow,Biscuit,Cream,200,36.05,52.27,56,18,Active,29-11-2024,270,PL003
+P0036,NF-BI-CRE-200-2,Cream Biscuit 200g Premium,Healthy Bite,Biscuit,Cream,200,36.38,52.75,57,18,Active,15-12-2023,270,PL002
+P0037,NF-BI-GLU-50-1,Glucose Biscuit 50g,NutriFlow,Biscuit,Glucose,50,13.04,18.91,20,18,Active,09-04-2024,270,PL002
+P0038,NF-BI-GLU-50-2,Glucose Biscuit 50g Premium,NutriFlow,Biscuit,Glucose,50,16.13,23.39,25,18,Active,27-09-2023,270,PL003
+P0039,NF-BI-GLU-80-1,Glucose Biscuit 80g,Healthy Bite,Biscuit,Glucose,80,17.75,25.74,28,18,Active,19-04-2023,270,PL001
+P0040,NF-BI-GLU-80-2,Glucose Biscuit 80g Premium,Healthy Bite,Biscuit,Glucose,80,20.09,29.13,31,18,Active,03-06-2024,270,PL002
+P0041,NF-BI-GLU-100-1,Glucose Biscuit 100g,Healthy Bite,Biscuit,Glucose,100,18.07,26.2,28,18,Active,15-06-2023,270,PL001
+P0042,NF-BI-GLU-100-2,Glucose Biscuit 100g Premium,Healthy Bite,Biscuit,Glucose,100,23.43,33.97,37,18,Active,05-09-2024,270,PL003
+P0043,NF-BI-GLU-120-1,Glucose Biscuit 120g,Daily Crunch,Biscuit,Glucose,120,19.94,28.91,31,18,Active,07-01-2024,270,PL002
+P0044,NF-BI-GLU-120-2,Glucose Biscuit 120g Premium,Daily Crunch,Biscuit,Glucose,120,20.21,29.3,32,18,Active,03-08-2024,270,PL001
+P0045,NF-BI-GLU-150-1,Glucose Biscuit 150g,NutriFlow,Biscuit,Glucose,150,29.12,42.22,46,18,Active,12-03-2023,270,PL001
+P0046,NF-BI-GLU-150-2,Glucose Biscuit 150g Premium,Healthy Bite,Biscuit,Glucose,150,24.9,36.1,39,18,Active,01-05-2024,270,PL001
+P0047,NF-BI-GLU-200-1,Glucose Biscuit 200g,Healthy Bite,Biscuit,Glucose,200,32.86,47.65,51,18,Active,13-09-2024,270,PL001
+P0048,NF-BI-GLU-200-2,Glucose Biscuit 200g Premium,Daily Crunch,Biscuit,Glucose,200,37.5,54.38,59,18,Active,25-07-2023,270,PL001
+P0049,NF-BI-SUG-50-1,Sugar Free Biscuit 50g,Healthy Bite,Biscuit,Sugar Free,50,12.79,18.55,20,18,Active,18-11-2024,270,PL002
+P0050,NF-BI-SUG-50-2,Sugar Free Biscuit 50g Premium,Healthy Bite,Biscuit,Sugar Free,50,13.07,18.95,20,18,Active,13-06-2024,270,PL002
+P0051,NF-BI-SUG-80-1,Sugar Free Biscuit 80g,Daily Crunch,Biscuit,Sugar Free,80,15.94,23.11,25,18,Active,07-03-2023,270,PL001
+P0052,NF-BI-SUG-80-2,Sugar Free Biscuit 80g Premium,Daily Crunch,Biscuit,Sugar Free,80,18.32,26.56,29,18,Active,24-08-2023,270,PL001
+P0053,NF-BI-SUG-100-1,Sugar Free Biscuit 100g,Healthy Bite,Biscuit,Sugar Free,100,17.05,24.72,27,18,Active,08-10-2024,270,PL001
+P0054,NF-BI-SUG-100-2,Sugar Free Biscuit 100g Premium,NutriFlow,Biscuit,Sugar Free,100,17.47,25.33,27,18,Active,02-02-2023,270,PL001
+P0055,NF-BI-SUG-120-1,Sugar Free Biscuit 120g,Daily Crunch,Biscuit,Sugar Free,120,23.4,33.93,37,18,Active,13-10-2023,270,PL001
+P0056,NF-BI-SUG-120-2,Sugar Free Biscuit 120g Premium,Healthy Bite,Biscuit,Sugar Free,120,21.3,30.89,33,18,Active,16-05-2023,270,PL002
+P0057,NF-BI-SUG-150-1,Sugar Free Biscuit 150g,Healthy Bite,Biscuit,Sugar Free,150,28.03,40.64,44,18,Active,06-09-2023,270,PL003
+P0058,NF-BI-SUG-150-2,Sugar Free Biscuit 150g Premium,Daily Crunch,Biscuit,Sugar Free,150,25.33,36.73,40,18,Active,10-04-2023,270,PL002
+P0059,NF-BI-SUG-200-1,Sugar Free Biscuit 200g,Healthy Bite,Biscuit,Sugar Free,200,33.48,48.55,52,18,Active,25-02-2024,270,PL002
+P0060,NF-BI-SUG-200-2,Sugar Free Biscuit 200g Premium,Daily Crunch,Biscuit,Sugar Free,200,31.38,45.5,49,18,Active,31-10-2024,270,PL003
+P0061,NF-CO-BUT-50-1,Butter Cookies 50g,Healthy Bite,Cookies,Butter,50,10.42,15.11,16,18,Active,14-12-2023,180,PL001
+P0062,NF-CO-BUT-50-2,Butter Cookies 50g Premium,NutriFlow,Cookies,Butter,50,11.34,16.44,18,18,Active,03-07-2024,180,PL001
+P0063,NF-CO-BUT-80-1,Butter Cookies 80g,Daily Crunch,Cookies,Butter,80,17.15,24.87,27,18,Active,13-10-2023,180,PL001
+P0064,NF-CO-BUT-80-2,Butter Cookies 80g Premium,Daily Crunch,Cookies,Butter,80,20.32,29.46,32,18,Active,19-03-2023,180,PL001
+P0065,NF-CO-BUT-100-1,Butter Cookies 100g,Daily Crunch,Cookies,Butter,100,17.69,25.65,28,18,Active,29-10-2024,180,PL003
+P0066,NF-CO-BUT-100-2,Butter Cookies 100g Premium,Healthy Bite,Cookies,Butter,100,23.78,34.48,37,18,Active,31-08-2023,180,PL001
+P0067,NF-CO-BUT-120-1,Butter Cookies 120g,NutriFlow,Cookies,Butter,120,23.2,33.64,36,18,Active,07-08-2023,180,PL002
+P0068,NF-CO-BUT-120-2,Butter Cookies 120g Premium,Daily Crunch,Cookies,Butter,120,20.95,30.38,33,18,Active,03-01-2023,180,PL001
+P0069,NF-CO-BUT-150-1,Butter Cookies 150g,Daily Crunch,Cookies,Butter,150,30.49,44.21,48,18,Active,10-04-2024,180,PL002
+P0070,NF-CO-BUT-150-2,Butter Cookies 150g Premium,Daily Crunch,Cookies,Butter,150,28.88,41.88,45,18,Active,23-07-2024,180,PL002
+P0071,NF-CO-BUT-200-1,Butter Cookies 200g,Healthy Bite,Cookies,Butter,200,34.41,49.89,54,18,Active,14-07-2023,180,PL003
+P0072,NF-CO-BUT-200-2,Butter Cookies 200g Premium,Daily Crunch,Cookies,Butter,200,37.78,54.78,59,18,Active,16-08-2024,180,PL001
+P0073,NF-CO-CHO-50-1,Chocolate Cookies 50g,Healthy Bite,Cookies,Chocolate,50,10.43,15.12,16,18,Active,18-11-2023,180,PL003
+P0074,NF-CO-CHO-50-2,Chocolate Cookies 50g Premium,NutriFlow,Cookies,Chocolate,50,14.09,20.43,22,18,Active,29-05-2024,180,PL001
+P0075,NF-CO-CHO-80-1,Chocolate Cookies 80g,Healthy Bite,Cookies,Chocolate,80,14.6,21.17,23,18,Active,04-06-2024,180,PL001
+P0076,NF-CO-CHO-80-2,Chocolate Cookies 80g Premium,NutriFlow,Cookies,Chocolate,80,14.68,21.29,23,18,Active,11-03-2023,180,PL001
+P0077,NF-CO-CHO-100-1,Chocolate Cookies 100g,Healthy Bite,Cookies,Chocolate,100,19.83,28.75,31,18,Active,06-08-2024,180,PL001
+P0078,NF-CO-CHO-100-2,Chocolate Cookies 100g Premium,NutriFlow,Cookies,Chocolate,100,21.16,30.68,33,18,Active,26-09-2024,180,PL003
+P0079,NF-CO-CHO-120-1,Chocolate Cookies 120g,NutriFlow,Cookies,Chocolate,120,24.4,35.38,38,18,Active,01-08-2024,180,PL002
+P0080,NF-CO-CHO-120-2,Chocolate Cookies 120g Premium,Healthy Bite,Cookies,Chocolate,120,26.34,38.19,41,18,Active,29-07-2023,180,PL002
+P0081,NF-CO-CHO-150-1,Chocolate Cookies 150g,Healthy Bite,Cookies,Chocolate,150,26.2,37.99,41,18,Active,29-09-2023,180,PL003
+P0082,NF-CO-CHO-150-2,Chocolate Cookies 150g Premium,Daily Crunch,Cookies,Chocolate,150,28.7,41.61,45,18,Active,04-11-2023,180,PL001
+P0083,NF-CO-CHO-200-1,Chocolate Cookies 200g,Daily Crunch,Cookies,Chocolate,200,37.5,54.38,59,18,Active,16-03-2023,180,PL002
+P0084,NF-CO-CHO-200-2,Chocolate Cookies 200g Premium,NutriFlow,Cookies,Chocolate,200,35.35,51.26,55,18,Active,30-07-2024,180,PL002
+P0085,NF-CO-OAT-50-1,Oatmeal Cookies 50g,NutriFlow,Cookies,Oatmeal,50,13.76,19.95,22,18,Active,02-06-2024,180,PL001
+P0086,NF-CO-OAT-50-2,Oatmeal Cookies 50g Premium,Daily Crunch,Cookies,Oatmeal,50,16.53,23.97,26,18,Active,12-03-2023,180,PL001
+P0087,NF-CO-OAT-80-1,Oatmeal Cookies 80g,NutriFlow,Cookies,Oatmeal,80,16.19,23.48,25,18,Active,24-03-2024,180,PL002
+P0088,NF-CO-OAT-80-2,Oatmeal Cookies 80g Premium,Healthy Bite,Cookies,Oatmeal,80,16.32,23.66,26,18,Active,31-10-2024,180,PL003
+P0089,NF-CO-OAT-100-1,Oatmeal Cookies 100g,Healthy Bite,Cookies,Oatmeal,100,21.68,31.44,34,18,Active,21-07-2024,180,PL001
+P0090,NF-CO-OAT-100-2,Oatmeal Cookies 100g Premium,Daily Crunch,Cookies,Oatmeal,100,17.73,25.71,28,18,Active,18-05-2023,180,PL003
+P0091,NF-CO-OAT-120-1,Oatmeal Cookies 120g,Daily Crunch,Cookies,Oatmeal,120,26.03,37.74,41,18,Active,20-07-2024,180,PL001
+P0092,NF-CO-OAT-120-2,Oatmeal Cookies 120g Premium,NutriFlow,Cookies,Oatmeal,120,21.77,31.57,34,18,Active,04-08-2023,180,PL002
+P0093,NF-CO-OAT-150-1,Oatmeal Cookies 150g,Healthy Bite,Cookies,Oatmeal,150,25.43,36.87,40,18,Active,11-10-2024,180,PL002
+P0094,NF-CO-OAT-150-2,Oatmeal Cookies 150g Premium,Daily Crunch,Cookies,Oatmeal,150,27.42,39.76,43,18,Active,22-02-2023,180,PL003
+P0095,NF-CO-OAT-200-1,Oatmeal Cookies 200g,NutriFlow,Cookies,Oatmeal,200,33.97,49.26,53,18,Active,11-10-2023,180,PL003
+P0096,NF-CO-OAT-200-2,Oatmeal Cookies 200g Premium,NutriFlow,Cookies,Oatmeal,200,33.33,48.33,52,18,Active,14-05-2023,180,PL001
+P0097,NF-CO-COC-50-1,Coconut Cookies 50g,Healthy Bite,Cookies,Coconut,50,11.13,16.14,17,18,Active,28-03-2024,180,PL002
+P0098,NF-CO-COC-50-2,Coconut Cookies 50g Premium,Healthy Bite,Cookies,Coconut,50,12.99,18.84,20,18,Active,10-01-2023,180,PL003
+P0099,NF-CO-COC-80-1,Coconut Cookies 80g,NutriFlow,Cookies,Coconut,80,20.82,30.19,33,18,Active,02-06-2023,180,PL001
+P0100,NF-CO-COC-80-2,Coconut Cookies 80g Premium,Healthy Bite,Cookies,Coconut,80,20.04,29.06,31,18,Active,19-08-2024,180,PL001
+P0101,NF-CO-COC-100-1,Coconut Cookies 100g,Healthy Bite,Cookies,Coconut,100,20.01,29.01,31,18,Active,12-02-2023,180,PL001
+P0102,NF-CO-COC-100-2,Coconut Cookies 100g Premium,Daily Crunch,Cookies,Coconut,100,23.29,33.77,36,18,Active,10-02-2023,180,PL002
+P0103,NF-CO-COC-120-1,Coconut Cookies 120g,Daily Crunch,Cookies,Coconut,120,24.57,35.63,38,18,Active,13-11-2024,180,PL001
+P0104,NF-CO-COC-120-2,Coconut Cookies 120g Premium,NutriFlow,Cookies,Coconut,120,25.26,36.63,40,18,Active,21-02-2024,180,PL002
+P0105,NF-CO-COC-150-1,Coconut Cookies 150g,Healthy Bite,Cookies,Coconut,150,25.08,36.37,39,18,Active,31-08-2023,180,PL003
+P0106,NF-CO-COC-150-2,Coconut Cookies 150g Premium,NutriFlow,Cookies,Coconut,150,30.17,43.75,47,18,Active,26-01-2023,180,PL001
+P0107,NF-CO-COC-200-1,Coconut Cookies 200g,NutriFlow,Cookies,Coconut,200,37.47,54.33,59,18,Active,26-02-2024,180,PL003
+P0108,NF-CO-COC-200-2,Coconut Cookies 200g Premium,Healthy Bite,Cookies,Coconut,200,36.68,53.19,57,18,Active,01-10-2023,180,PL003
+P0109,NF-CO-CAS-50-1,Cashew Cookies 50g,NutriFlow,Cookies,Cashew,50,10.76,15.6,17,18,Active,09-02-2023,180,PL003
+P0110,NF-CO-CAS-50-2,Cashew Cookies 50g Premium,Daily Crunch,Cookies,Cashew,50,11.4,16.53,18,18,Active,16-04-2024,180,PL001
+P0111,NF-CO-CAS-80-1,Cashew Cookies 80g,Daily Crunch,Cookies,Cashew,80,19.94,28.91,31,18,Active,22-08-2023,180,PL002
+P0112,NF-CO-CAS-80-2,Cashew Cookies 80g Premium,NutriFlow,Cookies,Cashew,80,18.82,27.29,29,18,Active,13-02-2024,180,PL001
+P0113,NF-CO-CAS-100-1,Cashew Cookies 100g,Daily Crunch,Cookies,Cashew,100,23.05,33.42,36,18,Active,13-10-2023,180,PL002
+P0114,NF-CO-CAS-100-2,Cashew Cookies 100g Premium,Daily Crunch,Cookies,Cashew,100,20.57,29.83,32,18,Active,26-11-2024,180,PL003
+P0115,NF-CO-CAS-120-1,Cashew Cookies 120g,Healthy Bite,Cookies,Cashew,120,26.37,38.24,41,18,Active,29-04-2023,180,PL002
+P0116,NF-CO-CAS-120-2,Cashew Cookies 120g Premium,Daily Crunch,Cookies,Cashew,120,23.86,34.6,37,18,Active,29-09-2023,180,PL001
+P0117,NF-CO-CAS-150-1,Cashew Cookies 150g,NutriFlow,Cookies,Cashew,150,28.18,40.86,44,18,Active,20-12-2023,180,PL001
+P0118,NF-CO-CAS-150-2,Cashew Cookies 150g Premium,Healthy Bite,Cookies,Cashew,150,27.05,39.22,42,18,Active,07-06-2024,180,PL002
+P0119,NF-CO-CAS-200-1,Cashew Cookies 200g,NutriFlow,Cookies,Cashew,200,37.3,54.08,58,18,Active,14-07-2023,180,PL002
+P0120,NF-CO-CAS-200-2,Cashew Cookies 200g Premium,Daily Crunch,Cookies,Cashew,200,35.96,52.14,56,18,Active,02-01-2023,180,PL001
+P0121,NF-CA-SPO-50-1,Sponge Cake 50g,Healthy Bite,Cake,Sponge,50,14.81,21.47,23,18,Active,17-11-2024,90,PL003
+P0122,NF-CA-SPO-50-2,Sponge Cake 50g Premium,NutriFlow,Cake,Sponge,50,13.02,18.88,20,18,Active,11-11-2024,90,PL002
+P0123,NF-CA-SPO-80-1,Sponge Cake 80g,Daily Crunch,Cake,Sponge,80,16.4,23.78,26,18,Active,08-05-2023,90,PL003
+P0124,NF-CA-SPO-80-2,Sponge Cake 80g Premium,Healthy Bite,Cake,Sponge,80,17.75,25.74,28,18,Active,13-11-2024,90,PL002
+P0125,NF-CA-SPO-100-1,Sponge Cake 100g,Daily Crunch,Cake,Sponge,100,19.82,28.74,31,18,Active,30-10-2023,90,PL002
+P0126,NF-CA-SPO-100-2,Sponge Cake 100g Premium,Healthy Bite,Cake,Sponge,100,18.34,26.59,29,18,Active,11-11-2024,90,PL001
+P0127,NF-CA-SPO-120-1,Sponge Cake 120g,Daily Crunch,Cake,Sponge,120,25.04,36.31,39,18,Active,28-06-2023,90,PL003
+P0128,NF-CA-SPO-120-2,Sponge Cake 120g Premium,Healthy Bite,Cake,Sponge,120,21.91,31.77,34,18,Active,15-07-2024,90,PL003
+P0129,NF-CA-SPO-150-1,Sponge Cake 150g,NutriFlow,Cake,Sponge,150,26.01,37.71,41,18,Active,16-03-2024,90,PL002
+P0130,NF-CA-SPO-150-2,Sponge Cake 150g Premium,Healthy Bite,Cake,Sponge,150,28.58,41.44,45,18,Active,21-04-2024,90,PL003
+P0131,NF-CA-SPO-200-1,Sponge Cake 200g,Daily Crunch,Cake,Sponge,200,35.73,51.81,56,18,Active,07-06-2024,90,PL002
+P0132,NF-CA-SPO-200-2,Sponge Cake 200g Premium,Daily Crunch,Cake,Sponge,200,32.19,46.68,50,18,Active,28-03-2023,90,PL003
+P0133,NF-CA-FRU-50-1,Fruit Cake 50g,Daily Crunch,Cake,Fruit,50,14.65,21.24,23,18,Active,26-09-2024,90,PL003
+P0134,NF-CA-FRU-50-2,Fruit Cake 50g Premium,Daily Crunch,Cake,Fruit,50,15.73,22.81,25,18,Active,29-08-2023,90,PL001
+P0135,NF-CA-FRU-80-1,Fruit Cake 80g,Healthy Bite,Cake,Fruit,80,15.77,22.87,25,18,Active,23-07-2023,90,PL002
+P0136,NF-CA-FRU-80-2,Fruit Cake 80g Premium,NutriFlow,Cake,Fruit,80,14.52,21.05,23,18,Active,01-05-2024,90,PL001
+P0137,NF-CA-FRU-100-1,Fruit Cake 100g,Healthy Bite,Cake,Fruit,100,20.19,29.28,32,18,Active,06-10-2024,90,PL001
+P0138,NF-CA-FRU-100-2,Fruit Cake 100g Premium,Healthy Bite,Cake,Fruit,100,22.03,31.94,34,18,Active,29-01-2024,90,PL001
+P0139,NF-CA-FRU-120-1,Fruit Cake 120g,Daily Crunch,Cake,Fruit,120,21.51,31.19,34,18,Active,02-11-2024,90,PL002
+P0140,NF-CA-FRU-120-2,Fruit Cake 120g Premium,Healthy Bite,Cake,Fruit,120,26.05,37.77,41,18,Active,20-04-2023,90,PL001
+P0141,NF-CA-FRU-150-1,Fruit Cake 150g,Daily Crunch,Cake,Fruit,150,25.23,36.58,40,18,Active,14-06-2024,90,PL001
+P0142,NF-CA-FRU-150-2,Fruit Cake 150g Premium,Daily Crunch,Cake,Fruit,150,27.9,40.45,44,18,Active,05-05-2023,90,PL001
+P0143,NF-CA-FRU-200-1,Fruit Cake 200g,Daily Crunch,Cake,Fruit,200,36.61,53.08,57,18,Active,14-11-2024,90,PL001
+P0144,NF-CA-FRU-200-2,Fruit Cake 200g Premium,Healthy Bite,Cake,Fruit,200,35.17,51,55,18,Active,29-03-2024,90,PL003
+P0145,NF-CA-CHO-50-1,Chocolate Cake 50g,Healthy Bite,Cake,Chocolate,50,16.24,23.55,25,18,Active,12-03-2024,90,PL003
+P0146,NF-CA-CHO-50-2,Chocolate Cake 50g Premium,Healthy Bite,Cake,Chocolate,50,16.28,23.61,25,18,Active,01-05-2024,90,PL002
+P0147,NF-CA-CHO-80-1,Chocolate Cake 80g,Daily Crunch,Cake,Chocolate,80,19.46,28.22,30,18,Active,14-10-2024,90,PL002
+P0148,NF-CA-CHO-80-2,Chocolate Cake 80g Premium,Daily Crunch,Cake,Chocolate,80,17.59,25.51,28,18,Active,02-09-2023,90,PL003
+P0149,NF-CA-CHO-100-1,Chocolate Cake 100g,Daily Crunch,Cake,Chocolate,100,17.54,25.43,27,18,Active,20-10-2023,90,PL002
+P0150,NF-CA-CHO-100-2,Chocolate Cake 100g Premium,NutriFlow,Cake,Chocolate,100,19.35,28.06,30,18,Active,07-07-2024,90,PL002
+P0151,NF-CA-CHO-120-1,Chocolate Cake 120g,NutriFlow,Cake,Chocolate,120,20.86,30.25,33,18,Active,28-01-2024,90,PL001
+P0152,NF-CA-CHO-120-2,Chocolate Cake 120g Premium,Healthy Bite,Cake,Chocolate,120,24.74,35.87,39,18,Active,07-03-2023,90,PL001
+P0153,NF-CA-CHO-150-1,Chocolate Cake 150g,Daily Crunch,Cake,Chocolate,150,26.32,38.16,41,18,Active,22-04-2024,90,PL002
+P0154,NF-CA-CHO-150-2,Chocolate Cake 150g Premium,Daily Crunch,Cake,Chocolate,150,25.45,36.9,40,18,Active,06-03-2024,90,PL001
+P0155,NF-CA-CHO-200-1,Chocolate Cake 200g,Daily Crunch,Cake,Chocolate,200,37.62,54.55,59,18,Active,21-01-2023,90,PL003
+P0156,NF-CA-CHO-200-2,Chocolate Cake 200g Premium,Healthy Bite,Cake,Chocolate,200,34.34,49.79,54,18,Active,27-12-2023,90,PL002
+P0157,NF-CA-VAN-50-1,Vanilla Cake 50g,Daily Crunch,Cake,Vanilla,50,15.97,23.16,25,18,Active,05-03-2024,90,PL002
+P0158,NF-CA-VAN-50-2,Vanilla Cake 50g Premium,Healthy Bite,Cake,Vanilla,50,15.14,21.95,24,18,Active,09-09-2024,90,PL003
+P0159,NF-CA-VAN-80-1,Vanilla Cake 80g,NutriFlow,Cake,Vanilla,80,15.74,22.82,25,18,Active,22-03-2024,90,PL002
+P0160,NF-CA-VAN-80-2,Vanilla Cake 80g Premium,Daily Crunch,Cake,Vanilla,80,16.92,24.53,26,18,Active,15-11-2024,90,PL001
+P0161,NF-CA-VAN-100-1,Vanilla Cake 100g,Healthy Bite,Cake,Vanilla,100,22.07,32,35,18,Active,23-04-2024,90,PL002
+P0162,NF-CA-VAN-100-2,Vanilla Cake 100g Premium,NutriFlow,Cake,Vanilla,100,20.74,30.07,32,18,Active,08-02-2024,90,PL003
+P0163,NF-CA-VAN-120-1,Vanilla Cake 120g,Healthy Bite,Cake,Vanilla,120,24.44,35.44,38,18,Active,27-03-2023,90,PL003
+P0164,NF-CA-VAN-120-2,Vanilla Cake 120g Premium,Healthy Bite,Cake,Vanilla,120,20.75,30.09,32,18,Active,17-04-2024,90,PL002
+P0165,NF-CA-VAN-150-1,Vanilla Cake 150g,NutriFlow,Cake,Vanilla,150,25.82,37.44,40,18,Active,02-12-2023,90,PL001
+P0166,NF-CA-VAN-150-2,Vanilla Cake 150g Premium,NutriFlow,Cake,Vanilla,150,26.29,38.12,41,18,Active,24-01-2024,90,PL002
+P0167,NF-CA-VAN-200-1,Vanilla Cake 200g,Daily Crunch,Cake,Vanilla,200,32.77,47.52,51,18,Active,25-03-2023,90,PL002
+P0168,NF-CA-VAN-200-2,Vanilla Cake 200g Premium,Daily Crunch,Cake,Vanilla,200,36.24,52.55,57,18,Active,23-02-2023,90,PL001
+P0169,NF-CA-ORA-50-1,Orange Cake 50g,Daily Crunch,Cake,Orange,50,14.55,21.1,23,18,Active,29-10-2024,90,PL001
+P0170,NF-CA-ORA-50-2,Orange Cake 50g Premium,NutriFlow,Cake,Orange,50,16.65,24.14,26,18,Active,24-07-2023,90,PL001
+P0171,NF-CA-ORA-80-1,Orange Cake 80g,NutriFlow,Cake,Orange,80,15.27,22.14,24,18,Active,10-05-2023,90,PL003
+P0172,NF-CA-ORA-80-2,Orange Cake 80g Premium,Daily Crunch,Cake,Orange,80,15,21.75,23,18,Active,12-08-2023,90,PL003
+P0173,NF-CA-ORA-100-1,Orange Cake 100g,Daily Crunch,Cake,Orange,100,18.79,27.25,29,18,Active,13-01-2024,90,PL003
+P0174,NF-CA-ORA-100-2,Orange Cake 100g Premium,NutriFlow,Cake,Orange,100,21.25,30.81,33,18,Active,28-04-2023,90,PL003
+P0175,NF-CA-ORA-120-1,Orange Cake 120g,NutriFlow,Cake,Orange,120,20.56,29.81,32,18,Active,27-01-2023,90,PL002
+P0176,NF-CA-ORA-120-2,Orange Cake 120g Premium,Daily Crunch,Cake,Orange,120,24.54,35.58,38,18,Active,20-01-2024,90,PL003
+P0177,NF-CA-ORA-150-1,Orange Cake 150g,Daily Crunch,Cake,Orange,150,25.39,36.82,40,18,Active,29-08-2024,90,PL003
+P0178,NF-CA-ORA-150-2,Orange Cake 150g Premium,Healthy Bite,Cake,Orange,150,25.7,37.27,40,18,Active,05-11-2023,90,PL003
+P0179,NF-CA-ORA-200-1,Orange Cake 200g,Healthy Bite,Cake,Orange,200,36.64,53.13,57,18,Active,02-08-2024,90,PL003
+P0180,NF-CA-ORA-200-2,Orange Cake 200g Premium,NutriFlow,Cake,Orange,200,34.73,50.36,54,18,Active,08-11-2024,90,PL002
+P0181,NF-NA-BHU-50-1,Bhujia Namkeen 50g,Daily Crunch,Namkeen,Bhujia,50,13.54,19.63,21,12,Active,16-12-2023,180,PL001
+P0182,NF-NA-BHU-50-2,Bhujia Namkeen 50g Premium,NutriFlow,Namkeen,Bhujia,50,15.76,22.85,25,12,Active,19-04-2023,180,PL002
+P0183,NF-NA-BHU-80-1,Bhujia Namkeen 80g,Daily Crunch,Namkeen,Bhujia,80,18.65,27.04,29,12,Active,15-04-2024,180,PL002
+P0184,NF-NA-BHU-80-2,Bhujia Namkeen 80g Premium,Healthy Bite,Namkeen,Bhujia,80,17.25,25.01,27,12,Active,18-06-2024,180,PL001
+P0185,NF-NA-BHU-100-1,Bhujia Namkeen 100g,Healthy Bite,Namkeen,Bhujia,100,21.31,30.9,33,12,Active,05-07-2024,180,PL002
+P0186,NF-NA-BHU-100-2,Bhujia Namkeen 100g Premium,Daily Crunch,Namkeen,Bhujia,100,20.05,29.07,31,12,Active,29-08-2024,180,PL002
+P0187,NF-NA-BHU-120-1,Bhujia Namkeen 120g,Daily Crunch,Namkeen,Bhujia,120,25.76,37.35,40,12,Active,30-03-2023,180,PL002
+P0188,NF-NA-BHU-120-2,Bhujia Namkeen 120g Premium,Daily Crunch,Namkeen,Bhujia,120,21.51,31.19,34,12,Active,20-04-2024,180,PL002
+P0189,NF-NA-BHU-150-1,Bhujia Namkeen 150g,Healthy Bite,Namkeen,Bhujia,150,28.68,41.59,45,12,Active,11-12-2023,180,PL003
+P0190,NF-NA-BHU-150-2,Bhujia Namkeen 150g Premium,NutriFlow,Namkeen,Bhujia,150,29.96,43.44,47,12,Active,06-07-2023,180,PL002
+P0191,NF-NA-BHU-200-1,Bhujia Namkeen 200g,Daily Crunch,Namkeen,Bhujia,200,33.48,48.55,52,12,Active,22-09-2023,180,PL001
+P0192,NF-NA-BHU-200-2,Bhujia Namkeen 200g Premium,Daily Crunch,Namkeen,Bhujia,200,37.16,53.88,58,12,Active,10-10-2023,180,PL002
+P0193,NF-NA-MIX-50-1,Mixture Namkeen 50g,Healthy Bite,Namkeen,Mixture,50,13.62,19.75,21,12,Active,15-07-2023,180,PL001
+P0194,NF-NA-MIX-50-2,Mixture Namkeen 50g Premium,NutriFlow,Namkeen,Mixture,50,15.04,21.81,24,12,Active,15-05-2024,180,PL001
+P0195,NF-NA-MIX-80-1,Mixture Namkeen 80g,Healthy Bite,Namkeen,Mixture,80,19.03,27.59,30,12,Active,23-10-2024,180,PL001
+P0196,NF-NA-MIX-80-2,Mixture Namkeen 80g Premium,Healthy Bite,Namkeen,Mixture,80,17.34,25.14,27,12,Active,18-01-2023,180,PL002
+P0197,NF-NA-MIX-100-1,Mixture Namkeen 100g,NutriFlow,Namkeen,Mixture,100,18.55,26.9,29,12,Active,07-09-2023,180,PL002
+P0198,NF-NA-MIX-100-2,Mixture Namkeen 100g Premium,Daily Crunch,Namkeen,Mixture,100,21.07,30.55,33,12,Active,29-04-2024,180,PL003
+P0199,NF-NA-MIX-120-1,Mixture Namkeen 120g,Healthy Bite,Namkeen,Mixture,120,22.21,32.2,35,12,Active,17-07-2024,180,PL003
+P0200,NF-NA-MIX-120-2,Mixture Namkeen 120g Premium,Daily Crunch,Namkeen,Mixture,120,24.72,35.84,39,12,Active,05-10-2023,180,PL002
+P0201,NF-NA-MIX-150-1,Mixture Namkeen 150g,Daily Crunch,Namkeen,Mixture,150,25.61,37.13,40,12,Active,17-07-2023,180,PL002
+P0202,NF-NA-MIX-150-2,Mixture Namkeen 150g Premium,Daily Crunch,Namkeen,Mixture,150,29.2,42.34,46,12,Active,09-07-2023,180,PL001
+P0203,NF-NA-MIX-200-1,Mixture Namkeen 200g,NutriFlow,Namkeen,Mixture,200,36.17,52.45,57,12,Active,11-10-2023,180,PL001
+P0204,NF-NA-MIX-200-2,Mixture Namkeen 200g Premium,Healthy Bite,Namkeen,Mixture,200,37.84,54.87,59,12,Active,21-06-2024,180,PL003
+P0205,NF-NA-CHI-50-1,Chips Namkeen 50g,Healthy Bite,Namkeen,Chips,50,16.86,24.45,26,12,Active,18-07-2023,180,PL002
+P0206,NF-NA-CHI-50-2,Chips Namkeen 50g Premium,Daily Crunch,Namkeen,Chips,50,12.53,18.17,20,12,Active,06-11-2023,180,PL001
+P0207,NF-NA-CHI-80-1,Chips Namkeen 80g,NutriFlow,Namkeen,Chips,80,17.94,26.01,28,12,Active,08-10-2023,180,PL003
+P0208,NF-NA-CHI-80-2,Chips Namkeen 80g Premium,NutriFlow,Namkeen,Chips,80,18.07,26.2,28,12,Active,10-05-2023,180,PL001
+P0209,NF-NA-CHI-100-1,Chips Namkeen 100g,Healthy Bite,Namkeen,Chips,100,17.72,25.69,28,12,Active,13-01-2023,180,PL002
+P0210,NF-NA-CHI-100-2,Chips Namkeen 100g Premium,Healthy Bite,Namkeen,Chips,100,20.29,29.42,32,12,Active,27-03-2024,180,PL002
+P0211,NF-NA-CHI-120-1,Chips Namkeen 120g,Daily Crunch,Namkeen,Chips,120,26.56,38.51,42,12,Active,16-09-2023,180,PL001
+P0212,NF-NA-CHI-120-2,Chips Namkeen 120g Premium,Daily Crunch,Namkeen,Chips,120,25.55,37.05,40,12,Active,15-02-2024,180,PL001
+P0213,NF-NA-CHI-150-1,Chips Namkeen 150g,Daily Crunch,Namkeen,Chips,150,28.04,40.66,44,12,Active,24-02-2023,180,PL001
+P0214,NF-NA-CHI-150-2,Chips Namkeen 150g Premium,NutriFlow,Namkeen,Chips,150,29.68,43.04,46,12,Active,08-11-2023,180,PL001
+P0215,NF-NA-CHI-200-1,Chips Namkeen 200g,NutriFlow,Namkeen,Chips,200,31.83,46.15,50,12,Active,02-03-2024,180,PL001
+P0216,NF-NA-CHI-200-2,Chips Namkeen 200g Premium,Healthy Bite,Namkeen,Chips,200,36.54,52.98,57,12,Active,20-08-2023,180,PL003
+P0217,NF-NA-ALO-50-1,Aloo Bhujia Namkeen 50g,Healthy Bite,Namkeen,Aloo Bhujia,50,13.15,19.07,21,12,Active,29-03-2024,180,PL002
+P0218,NF-NA-ALO-50-2,Aloo Bhujia Namkeen 50g Premium,Daily Crunch,Namkeen,Aloo Bhujia,50,16.93,24.55,27,12,Active,09-11-2023,180,PL003
+P0219,NF-NA-ALO-80-1,Aloo Bhujia Namkeen 80g,Healthy Bite,Namkeen,Aloo Bhujia,80,14.62,21.2,23,12,Active,12-04-2023,180,PL003
+P0220,NF-NA-ALO-80-2,Aloo Bhujia Namkeen 80g Premium,NutriFlow,Namkeen,Aloo Bhujia,80,15.68,22.74,25,12,Active,07-11-2024,180,PL003
+P0221,NF-NA-ALO-100-1,Aloo Bhujia Namkeen 100g,NutriFlow,Namkeen,Aloo Bhujia,100,18.68,27.09,29,12,Active,19-07-2024,180,PL001
+P0222,NF-NA-ALO-100-2,Aloo Bhujia Namkeen 100g Premium,NutriFlow,Namkeen,Aloo Bhujia,100,17.02,24.68,27,12,Active,06-04-2024,180,PL001
+P0223,NF-NA-ALO-120-1,Aloo Bhujia Namkeen 120g,Healthy Bite,Namkeen,Aloo Bhujia,120,23.09,33.48,36,12,Active,03-02-2023,180,PL003
+P0224,NF-NA-ALO-120-2,Aloo Bhujia Namkeen 120g Premium,NutriFlow,Namkeen,Aloo Bhujia,120,24.75,35.89,39,12,Active,09-04-2024,180,PL002
+P0225,NF-NA-ALO-150-1,Aloo Bhujia Namkeen 150g,NutriFlow,Namkeen,Aloo Bhujia,150,25.63,37.16,40,12,Active,28-09-2023,180,PL003
+P0226,NF-NA-ALO-150-2,Aloo Bhujia Namkeen 150g Premium,Healthy Bite,Namkeen,Aloo Bhujia,150,28.63,41.51,45,12,Active,22-07-2023,180,PL003
+P0227,NF-NA-ALO-200-1,Aloo Bhujia Namkeen 200g,Daily Crunch,Namkeen,Aloo Bhujia,200,34.81,50.47,55,12,Active,25-10-2024,180,PL001
+P0228,NF-NA-ALO-200-2,Aloo Bhujia Namkeen 200g Premium,NutriFlow,Namkeen,Aloo Bhujia,200,36.79,53.35,58,12,Active,15-03-2023,180,PL002
+P0229,NF-NA-MAS-50-1,Masala Mix Namkeen 50g,NutriFlow,Namkeen,Masala Mix,50,15.55,22.55,24,12,Active,01-09-2024,180,PL001
+P0230,NF-NA-MAS-50-2,Masala Mix Namkeen 50g Premium,Healthy Bite,Namkeen,Masala Mix,50,16.45,23.85,26,12,Active,25-03-2024,180,PL003
+P0231,NF-NA-MAS-80-1,Masala Mix Namkeen 80g,NutriFlow,Namkeen,Masala Mix,80,19.02,27.58,30,12,Active,17-02-2024,180,PL002
+P0232,NF-NA-MAS-80-2,Masala Mix Namkeen 80g Premium,Daily Crunch,Namkeen,Masala Mix,80,17.98,26.07,28,12,Active,24-03-2024,180,PL003
+P0233,NF-NA-MAS-100-1,Masala Mix Namkeen 100g,NutriFlow,Namkeen,Masala Mix,100,17.28,25.06,27,12,Active,18-03-2024,180,PL003
+P0234,NF-NA-MAS-100-2,Masala Mix Namkeen 100g Premium,Healthy Bite,Namkeen,Masala Mix,100,21.23,30.78,33,12,Active,27-01-2023,180,PL002
+P0235,NF-NA-MAS-120-1,Masala Mix Namkeen 120g,NutriFlow,Namkeen,Masala Mix,120,26.53,38.47,42,12,Active,12-08-2024,180,PL001
+P0236,NF-NA-MAS-120-2,Masala Mix Namkeen 120g Premium,Healthy Bite,Namkeen,Masala Mix,120,26.8,38.86,42,12,Active,19-11-2024,180,PL001
+P0237,NF-NA-MAS-150-1,Masala Mix Namkeen 150g,Daily Crunch,Namkeen,Masala Mix,150,24.28,35.21,38,12,Active,29-06-2023,180,PL003
+P0238,NF-NA-MAS-150-2,Masala Mix Namkeen 150g Premium,Daily Crunch,Namkeen,Masala Mix,150,28.56,41.41,45,12,Active,12-10-2023,180,PL003
+P0239,NF-NA-MAS-200-1,Masala Mix Namkeen 200g,NutriFlow,Namkeen,Masala Mix,200,34.05,49.37,53,12,Active,18-05-2024,180,PL003
+P0240,NF-NA-MAS-200-2,Masala Mix Namkeen 200g Premium,NutriFlow,Namkeen,Masala Mix,200,33.44,48.49,52,12,Active,08-12-2023,180,PL002
+P0241,NF-RU-MIL-50-1,Milk Rusk 50g,Daily Crunch,Rusk,Milk,50,10.73,15.56,17,5,Active,14-06-2023,240,PL003
+P0242,NF-RU-MIL-50-2,Milk Rusk 50g Premium,Daily Crunch,Rusk,Milk,50,14.86,21.55,23,5,Active,23-10-2023,240,PL002
+P0243,NF-RU-MIL-80-1,Milk Rusk 80g,Healthy Bite,Rusk,Milk,80,19.89,28.84,31,5,Active,17-07-2024,240,PL002
+P0244,NF-RU-MIL-80-2,Milk Rusk 80g Premium,NutriFlow,Rusk,Milk,80,14.82,21.49,23,5,Active,16-09-2023,240,PL002
+P0245,NF-RU-MIL-100-1,Milk Rusk 100g,Daily Crunch,Rusk,Milk,100,23.79,34.5,37,5,Active,18-02-2024,240,PL001
+P0246,NF-RU-MIL-100-2,Milk Rusk 100g Premium,Healthy Bite,Rusk,Milk,100,21.6,31.32,34,5,Active,09-07-2024,240,PL001
+P0247,NF-RU-MIL-120-1,Milk Rusk 120g,Daily Crunch,Rusk,Milk,120,20.18,29.26,32,5,Active,14-06-2024,240,PL002
+P0248,NF-RU-MIL-120-2,Milk Rusk 120g Premium,Daily Crunch,Rusk,Milk,120,25.1,36.4,39,5,Active,02-10-2024,240,PL003
+P0249,NF-RU-MIL-150-1,Milk Rusk 150g,Daily Crunch,Rusk,Milk,150,25.42,36.86,40,5,Active,16-07-2024,240,PL001
+P0250,NF-RU-MIL-150-2,Milk Rusk 150g Premium,NutriFlow,Rusk,Milk,150,27.07,39.25,42,5,Active,11-05-2024,240,PL002
+P0251,NF-RU-MIL-200-1,Milk Rusk 200g,NutriFlow,Rusk,Milk,200,37.81,54.82,59,5,Active,15-09-2024,240,PL001
+P0252,NF-RU-MIL-200-2,Milk Rusk 200g Premium,NutriFlow,Rusk,Milk,200,32.11,46.56,50,5,Active,18-07-2024,240,PL003
+P0253,NF-RU-ELA-50-1,Elaichi Rusk 50g,NutriFlow,Rusk,Elaichi,50,12.86,18.65,20,5,Active,19-08-2023,240,PL003
+P0254,NF-RU-ELA-50-2,Elaichi Rusk 50g Premium,NutriFlow,Rusk,Elaichi,50,16.63,24.11,26,5,Active,25-10-2024,240,PL002
+P0255,NF-RU-ELA-80-1,Elaichi Rusk 80g,NutriFlow,Rusk,Elaichi,80,20.73,30.06,32,5,Active,26-10-2023,240,PL002
+P0256,NF-RU-ELA-80-2,Elaichi Rusk 80g Premium,Healthy Bite,Rusk,Elaichi,80,16.11,23.36,25,5,Active,09-05-2024,240,PL003
+P0257,NF-RU-ELA-100-1,Elaichi Rusk 100g,Daily Crunch,Rusk,Elaichi,100,20.2,29.29,32,5,Active,29-05-2023,240,PL001
+P0258,NF-RU-ELA-100-2,Elaichi Rusk 100g Premium,Daily Crunch,Rusk,Elaichi,100,23.45,34,37,5,Active,04-06-2024,240,PL001
+P0259,NF-RU-ELA-120-1,Elaichi Rusk 120g,Healthy Bite,Rusk,Elaichi,120,25.85,37.48,40,5,Active,10-10-2023,240,PL001
+P0260,NF-RU-ELA-120-2,Elaichi Rusk 120g Premium,Daily Crunch,Rusk,Elaichi,120,26.34,38.19,41,5,Active,03-06-2024,240,PL002
+P0261,NF-RU-ELA-150-1,Elaichi Rusk 150g,Daily Crunch,Rusk,Elaichi,150,25.98,37.67,41,5,Active,02-11-2023,240,PL001
+P0262,NF-RU-ELA-150-2,Elaichi Rusk 150g Premium,Healthy Bite,Rusk,Elaichi,150,30.99,44.94,49,5,Active,16-05-2024,240,PL003
+P0263,NF-RU-ELA-200-1,Elaichi Rusk 200g,NutriFlow,Rusk,Elaichi,200,34.77,50.42,54,5,Active,20-12-2023,240,PL002
+P0264,NF-RU-ELA-200-2,Elaichi Rusk 200g Premium,Daily Crunch,Rusk,Elaichi,200,36.34,52.69,57,5,Active,22-01-2024,240,PL003
+P0265,NF-RU-WHO-50-1,Whole Wheat Rusk 50g,Daily Crunch,Rusk,Whole Wheat,50,16.09,23.33,25,5,Active,02-09-2023,240,PL002
+P0266,NF-RU-WHO-50-2,Whole Wheat Rusk 50g Premium,Healthy Bite,Rusk,Whole Wheat,50,11.63,16.86,18,5,Active,25-02-2024,240,PL002
+P0267,NF-RU-WHO-80-1,Whole Wheat Rusk 80g,NutriFlow,Rusk,Whole Wheat,80,19.41,28.14,30,5,Active,26-01-2024,240,PL002
+P0268,NF-RU-WHO-80-2,Whole Wheat Rusk 80g Premium,Daily Crunch,Rusk,Whole Wheat,80,19.75,28.64,31,5,Active,29-10-2024,240,PL003
+P0269,NF-RU-WHO-100-1,Whole Wheat Rusk 100g,NutriFlow,Rusk,Whole Wheat,100,23.75,34.44,37,5,Active,10-05-2023,240,PL002
+P0270,NF-RU-WHO-100-2,Whole Wheat Rusk 100g Premium,Healthy Bite,Rusk,Whole Wheat,100,19.32,28.01,30,5,Active,13-04-2023,240,PL003
+P0271,NF-RU-WHO-120-1,Whole Wheat Rusk 120g,Daily Crunch,Rusk,Whole Wheat,120,23.48,34.05,37,5,Active,12-04-2024,240,PL001
+P0272,NF-RU-WHO-120-2,Whole Wheat Rusk 120g Premium,NutriFlow,Rusk,Whole Wheat,120,20.81,30.17,33,5,Active,01-11-2024,240,PL003
+P0273,NF-RU-WHO-150-1,Whole Wheat Rusk 150g,NutriFlow,Rusk,Whole Wheat,150,27.29,39.57,43,5,Active,29-09-2023,240,PL001
+P0274,NF-RU-WHO-150-2,Whole Wheat Rusk 150g Premium,Daily Crunch,Rusk,Whole Wheat,150,28.85,41.83,45,5,Active,27-10-2024,240,PL003
+P0275,NF-RU-WHO-200-1,Whole Wheat Rusk 200g,NutriFlow,Rusk,Whole Wheat,200,36.97,53.61,58,5,Active,30-06-2024,240,PL002
+P0276,NF-RU-WHO-200-2,Whole Wheat Rusk 200g Premium,Daily Crunch,Rusk,Whole Wheat,200,35.39,51.32,55,5,Active,14-05-2024,240,PL002
+P0277,NF-RU-BUT-50-1,Butter Rusk 50g,Healthy Bite,Rusk,Butter,50,14.32,20.76,22,5,Active,29-08-2023,240,PL001
+P0278,NF-RU-BUT-50-2,Butter Rusk 50g Premium,Healthy Bite,Rusk,Butter,50,16.45,23.85,26,5,Active,21-08-2023,240,PL003
+P0279,NF-RU-BUT-80-1,Butter Rusk 80g,Healthy Bite,Rusk,Butter,80,17.24,25,27,5,Active,11-04-2023,240,PL001
+P0280,NF-RU-BUT-80-2,Butter Rusk 80g Premium,Healthy Bite,Rusk,Butter,80,20.31,29.45,32,5,Active,30-03-2024,240,PL003
+P0281,NF-RU-BUT-100-1,Butter Rusk 100g,NutriFlow,Rusk,Butter,100,19.1,27.7,30,5,Active,30-01-2023,240,PL003
+P0282,NF-RU-BUT-100-2,Butter Rusk 100g Premium,NutriFlow,Rusk,Butter,100,22.57,32.73,35,5,Active,28-10-2023,240,PL002
+P0283,NF-RU-BUT-120-1,Butter Rusk 120g,Daily Crunch,Rusk,Butter,120,22.81,33.07,36,5,Active,08-09-2023,240,PL002
+P0284,NF-RU-BUT-120-2,Butter Rusk 120g Premium,Healthy Bite,Rusk,Butter,120,23.76,34.45,37,5,Active,04-07-2023,240,PL002
+P0285,NF-RU-BUT-150-1,Butter Rusk 150g,NutriFlow,Rusk,Butter,150,24.55,35.6,38,5,Active,27-01-2024,240,PL001
+P0286,NF-RU-BUT-150-2,Butter Rusk 150g Premium,Healthy Bite,Rusk,Butter,150,25.69,37.25,40,5,Active,20-08-2024,240,PL003
+P0287,NF-RU-BUT-200-1,Butter Rusk 200g,NutriFlow,Rusk,Butter,200,34.23,49.63,54,5,Active,18-09-2023,240,PL001
+P0288,NF-RU-BUT-200-2,Butter Rusk 200g Premium,Daily Crunch,Rusk,Butter,200,35.67,51.72,56,5,Active,21-04-2024,240,PL002
+P0289,NF-RU-CLA-50-1,Classic Rusk 50g,Daily Crunch,Rusk,Classic,50,13.83,20.05,22,5,Active,17-03-2023,240,PL003
+P0290,NF-RU-CLA-50-2,Classic Rusk 50g Premium,Daily Crunch,Rusk,Classic,50,16.91,24.52,26,5,Active,03-11-2023,240,PL002
+P0291,NF-RU-CLA-80-1,Classic Rusk 80g,Healthy Bite,Rusk,Classic,80,19.03,27.59,30,5,Active,12-04-2024,240,PL002
+P0292,NF-RU-CLA-80-2,Classic Rusk 80g Premium,Daily Crunch,Rusk,Classic,80,21.2,30.74,33,5,Active,09-05-2024,240,PL001
+P0293,NF-RU-CLA-100-1,Classic Rusk 100g,NutriFlow,Rusk,Classic,100,19.67,28.52,31,5,Active,03-01-2024,240,PL001
+P0294,NF-RU-CLA-100-2,Classic Rusk 100g Premium,Healthy Bite,Rusk,Classic,100,23.95,34.73,38,5,Active,30-10-2023,240,PL002
+P0295,NF-RU-CLA-120-1,Classic Rusk 120g,NutriFlow,Rusk,Classic,120,22.57,32.73,35,5,Active,09-01-2023,240,PL003
+P0296,NF-RU-CLA-120-2,Classic Rusk 120g Premium,Healthy Bite,Rusk,Classic,120,25.25,36.61,40,5,Active,20-02-2023,240,PL003
+P0297,NF-RU-CLA-150-1,Classic Rusk 150g,Healthy Bite,Rusk,Classic,150,27.48,39.85,43,5,Active,21-10-2023,240,PL003
+P0298,NF-RU-CLA-150-2,Classic Rusk 150g Premium,NutriFlow,Rusk,Classic,150,29.61,42.93,46,5,Active,13-08-2023,240,PL003
+P0299,NF-RU-CLA-200-1,Classic Rusk 200g,Healthy Bite,Rusk,Classic,200,35.35,51.26,55,5,Active,25-11-2024,240,PL001
+P0300,NF-RU-CLA-200-2,Classic Rusk 200g Premium,Healthy Bite,Rusk,Classic,200,35.77,51.87,56,5,Active,21-05-2023,240,PL003

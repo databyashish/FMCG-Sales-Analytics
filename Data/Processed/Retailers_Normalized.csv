@@ -1,0 +1,136 @@
+﻿RetailerID,RetailerName,Channel,OutletType,DistributorID,SalesRepID,Status,CreatedDate,MobileNumber,CityID
+R001,Kolkata Retail Store 1,General Trade,Kirana,D001,SR001,Active,01-01-2025,9800000001,CT001
+R009,Kolkata Retail Store 9,General Trade,Kirana,D003,SR009,Active,09-09-2025,9800000009,CT001
+R002,Howrah Retail Store 2,Modern Trade,Supermarket,D002,SR002,Active,02-02-2025,9800000002,CT002
+R003,Durgapur Retail Store 3,General Trade,Mini Mart,D003,SR003,Active,03-03-2025,9800000003,CT003
+R004,Siliguri Retail Store 4,Modern Trade,Wholesale Outlet,D004,SR004,Active,04-04-2025,9800000004,CT004
+R005,Asansol Retail Store 5,General Trade,Kirana,D005,SR005,Active,05-05-2025,9800000005,CT005
+R006,Malda Retail Store 6,Modern Trade,Supermarket,D006,SR006,Active,06-06-2025,9800000006,CT006
+R008,Bardhaman Retail Store 8,Modern Trade,Wholesale Outlet,D002,SR008,Active,08-08-2025,9800000008,CT007
+R007,Kharagpur Retail Store 7,General Trade,Mini Mart,D001,SR007,Active,07-07-2025,9800000007,CT008
+R010,Howrah Retail Store 10,Modern Trade,Supermarket,D004,SR010,Active,10-10-2025,9800000010,CT002
+R011,Durgapur Retail Store 11,General Trade,Mini Mart,D005,SR011,Active,11-11-2025,9800000011,CT003
+R012,Siliguri Retail Store 12,Modern Trade,Wholesale Outlet,D006,SR012,Active,12-12-2025,9800000012,CT004
+R013,Asansol Retail Store 13,General Trade,Kirana,D001,SR001,Active,13-01-2025,9800000013,CT005
+R014,Malda Retail Store 14,Modern Trade,Supermarket,D002,SR002,Active,14-02-2025,9800000014,CT006
+R015,Kharagpur Retail Store 15,General Trade,Mini Mart,D003,SR003,Active,15-03-2025,9800000015,CT008
+R016,Bardhaman Retail Store 16,Modern Trade,Wholesale Outlet,D004,SR004,Active,16-04-2025,9800000016,CT007
+R017,Kolkata Retail Store 17,General Trade,Kirana,D005,SR005,Active,17-05-2025,9800000017,CT001
+R018,Howrah Retail Store 18,Modern Trade,Supermarket,D006,SR006,Active,18-06-2025,9800000018,CT002
+R019,Durgapur Retail Store 19,General Trade,Mini Mart,D001,SR007,Active,19-07-2025,9800000019,CT003
+R020,Siliguri Retail Store 20,Modern Trade,Wholesale Outlet,D002,SR008,Active,20-08-2025,9800000020,CT004
+R021,Asansol Retail Store 21,General Trade,Kirana,D003,SR009,Active,21-09-2025,9800000021,CT005
+R022,Malda Retail Store 22,Modern Trade,Supermarket,D004,SR010,Active,22-10-2025,9800000022,CT006
+R023,Kharagpur Retail Store 23,General Trade,Mini Mart,D005,SR011,Active,23-11-2025,9800000023,CT008
+R024,Bardhaman Retail Store 24,Modern Trade,Wholesale Outlet,D006,SR012,Active,24-12-2025,9800000024,CT007
+R025,Kolkata Retail Store 25,General Trade,Kirana,D001,SR001,Active,25-01-2025,9800000025,CT001
+R026,Howrah Retail Store 26,Modern Trade,Supermarket,D002,SR002,Active,26-02-2025,9800000026,CT002
+R027,Durgapur Retail Store 27,General Trade,Mini Mart,D003,SR003,Active,27-03-2025,9800000027,CT003
+R028,Siliguri Retail Store 28,Modern Trade,Wholesale Outlet,D004,SR004,Active,28-04-2025,9800000028,CT004
+R029,Asansol Retail Store 29,General Trade,Kirana,D005,SR005,Active,01-05-2025,9800000029,CT005
+R030,Malda Retail Store 30,Modern Trade,Supermarket,D006,SR006,Active,02-06-2025,9800000030,CT006
+R031,Kharagpur Retail Store 31,General Trade,Mini Mart,D001,SR007,Active,03-07-2025,9800000031,CT008
+R032,Bardhaman Retail Store 32,Modern Trade,Wholesale Outlet,D002,SR008,Active,04-08-2025,9800000032,CT007
+R033,Kolkata Retail Store 33,General Trade,Kirana,D003,SR009,Active,05-09-2025,9800000033,CT001
+R034,Howrah Retail Store 34,Modern Trade,Supermarket,D004,SR010,Active,06-10-2025,9800000034,CT002
+R035,Durgapur Retail Store 35,General Trade,Mini Mart,D005,SR011,Active,07-11-2025,9800000035,CT003
+R036,Siliguri Retail Store 36,Modern Trade,Wholesale Outlet,D006,SR012,Active,08-12-2025,9800000036,CT004
+R037,Asansol Retail Store 37,General Trade,Kirana,D001,SR001,Active,09-01-2025,9800000037,CT005
+R038,Malda Retail Store 38,Modern Trade,Supermarket,D002,SR002,Active,10-02-2025,9800000038,CT006
+R039,Kharagpur Retail Store 39,General Trade,Mini Mart,D003,SR003,Active,11-03-2025,9800000039,CT008
+R040,Bardhaman Retail Store 40,Modern Trade,Wholesale Outlet,D004,SR004,Active,12-04-2025,9800000040,CT007
+R041,Kolkata Retail Store 41,General Trade,Kirana,D005,SR005,Active,13-05-2025,9800000041,CT001
+R042,Howrah Retail Store 42,Modern Trade,Supermarket,D006,SR006,Active,14-06-2025,9800000042,CT002
+R043,Durgapur Retail Store 43,General Trade,Mini Mart,D001,SR007,Active,15-07-2025,9800000043,CT003
+R044,Siliguri Retail Store 44,Modern Trade,Wholesale Outlet,D002,SR008,Active,16-08-2025,9800000044,CT004
+R045,Asansol Retail Store 45,General Trade,Kirana,D003,SR009,Active,17-09-2025,9800000045,CT005
+R046,Malda Retail Store 46,Modern Trade,Supermarket,D004,SR010,Active,18-10-2025,9800000046,CT006
+R047,Kharagpur Retail Store 47,General Trade,Mini Mart,D005,SR011,Active,19-11-2025,9800000047,CT008
+R048,Bardhaman Retail Store 48,Modern Trade,Wholesale Outlet,D006,SR012,Active,20-12-2025,9800000048,CT007
+R049,Kolkata Retail Store 49,General Trade,Kirana,D001,SR001,Active,21-01-2025,9800000049,CT001
+R050,Howrah Retail Store 50,Modern Trade,Supermarket,D002,SR002,Active,22-02-2025,9800000050,CT002
+R051,Durgapur Retail Store 51,General Trade,Mini Mart,D003,SR003,Active,23-03-2025,9800000051,CT003
+R052,Siliguri Retail Store 52,Modern Trade,Wholesale Outlet,D004,SR004,Active,24-04-2025,9800000052,CT004
+R053,Asansol Retail Store 53,General Trade,Kirana,D005,SR005,Active,25-05-2025,9800000053,CT005
+R054,Malda Retail Store 54,Modern Trade,Supermarket,D006,SR006,Active,26-06-2025,9800000054,CT006
+R055,Kharagpur Retail Store 55,General Trade,Mini Mart,D001,SR007,Active,27-07-2025,9800000055,CT008
+R056,Bardhaman Retail Store 56,Modern Trade,Wholesale Outlet,D002,SR008,Active,28-08-2025,9800000056,CT007
+R057,Kolkata Retail Store 57,General Trade,Kirana,D003,SR009,Active,01-09-2025,9800000057,CT001
+R058,Howrah Retail Store 58,Modern Trade,Supermarket,D004,SR010,Active,02-10-2025,9800000058,CT002
+R059,Durgapur Retail Store 59,General Trade,Mini Mart,D005,SR011,Active,03-11-2025,9800000059,CT003
+R060,Siliguri Retail Store 60,Modern Trade,Wholesale Outlet,D006,SR012,Active,04-12-2025,9800000060,CT004
+R061,Asansol Retail Store 61,General Trade,Kirana,D001,SR001,Active,05-01-2025,9800000061,CT005
+R062,Malda Retail Store 62,Modern Trade,Supermarket,D002,SR002,Active,06-02-2025,9800000062,CT006
+R063,Kharagpur Retail Store 63,General Trade,Mini Mart,D003,SR003,Active,07-03-2025,9800000063,CT008
+R064,Bardhaman Retail Store 64,Modern Trade,Wholesale Outlet,D004,SR004,Active,08-04-2025,9800000064,CT007
+R065,Kolkata Retail Store 65,General Trade,Kirana,D005,SR005,Active,09-05-2025,9800000065,CT001
+R066,Howrah Retail Store 66,Modern Trade,Supermarket,D006,SR006,Active,10-06-2025,9800000066,CT002
+R067,Durgapur Retail Store 67,General Trade,Mini Mart,D001,SR007,Active,11-07-2025,9800000067,CT003
+R068,Siliguri Retail Store 68,Modern Trade,Wholesale Outlet,D002,SR008,Active,12-08-2025,9800000068,CT004
+R069,Asansol Retail Store 69,General Trade,Kirana,D003,SR009,Active,13-09-2025,9800000069,CT005
+R070,Malda Retail Store 70,Modern Trade,Supermarket,D004,SR010,Active,14-10-2025,9800000070,CT006
+R071,Kharagpur Retail Store 71,General Trade,Mini Mart,D005,SR011,Active,15-11-2025,9800000071,CT008
+R072,Bardhaman Retail Store 72,Modern Trade,Wholesale Outlet,D006,SR012,Active,16-12-2025,9800000072,CT007
+R073,Kolkata Retail Store 73,General Trade,Kirana,D001,SR001,Active,17-01-2025,9800000073,CT001
+R074,Howrah Retail Store 74,Modern Trade,Supermarket,D002,SR002,Active,18-02-2025,9800000074,CT002
+R075,Durgapur Retail Store 75,General Trade,Mini Mart,D003,SR003,Active,19-03-2025,9800000075,CT003
+R076,Siliguri Retail Store 76,Modern Trade,Wholesale Outlet,D004,SR004,Active,20-04-2025,9800000076,CT004
+R077,Asansol Retail Store 77,General Trade,Kirana,D005,SR005,Active,21-05-2025,9800000077,CT005
+R078,Malda Retail Store 78,Modern Trade,Supermarket,D006,SR006,Active,22-06-2025,9800000078,CT006
+R079,Kharagpur Retail Store 79,General Trade,Mini Mart,D001,SR007,Active,23-07-2025,9800000079,CT008
+R080,Bardhaman Retail Store 80,Modern Trade,Wholesale Outlet,D002,SR008,Active,24-08-2025,9800000080,CT007
+R081,Kolkata Retail Store 81,General Trade,Kirana,D003,SR009,Active,25-09-2025,9800000081,CT001
+R082,Howrah Retail Store 82,Modern Trade,Supermarket,D004,SR010,Active,26-10-2025,9800000082,CT002
+R083,Durgapur Retail Store 83,General Trade,Mini Mart,D005,SR011,Active,27-11-2025,9800000083,CT003
+R084,Siliguri Retail Store 84,Modern Trade,Wholesale Outlet,D006,SR012,Active,28-12-2025,9800000084,CT004
+R085,Asansol Retail Store 85,General Trade,Kirana,D001,SR001,Active,01-01-2025,9800000085,CT005
+R086,Malda Retail Store 86,Modern Trade,Supermarket,D002,SR002,Active,02-02-2025,9800000086,CT006
+R087,Kharagpur Retail Store 87,General Trade,Mini Mart,D003,SR003,Active,03-03-2025,9800000087,CT008
+R088,Bardhaman Retail Store 88,Modern Trade,Wholesale Outlet,D004,SR004,Active,04-04-2025,9800000088,CT007
+R089,Kolkata Retail Store 89,General Trade,Kirana,D005,SR005,Active,05-05-2025,9800000089,CT001
+R090,Howrah Retail Store 90,Modern Trade,Supermarket,D006,SR006,Active,06-06-2025,9800000090,CT002
+R091,Durgapur Retail Store 91,General Trade,Mini Mart,D001,SR007,Active,07-07-2025,9800000091,CT003
+R092,Siliguri Retail Store 92,Modern Trade,Wholesale Outlet,D002,SR008,Active,08-08-2025,9800000092,CT004
+R093,Asansol Retail Store 93,General Trade,Kirana,D003,SR009,Active,09-09-2025,9800000093,CT005
+R094,Malda Retail Store 94,Modern Trade,Supermarket,D004,SR010,Active,10-10-2025,9800000094,CT006
+R095,Kharagpur Retail Store 95,General Trade,Mini Mart,D005,SR011,Active,11-11-2025,9800000095,CT008
+R096,Bardhaman Retail Store 96,Modern Trade,Wholesale Outlet,D006,SR012,Active,12-12-2025,9800000096,CT007
+R097,Kolkata Retail Store 97,General Trade,Kirana,D001,SR001,Active,13-01-2025,9800000097,CT001
+R098,Howrah Retail Store 98,Modern Trade,Supermarket,D002,SR002,Active,14-02-2025,9800000098,CT002
+R099,Durgapur Retail Store 99,General Trade,Mini Mart,D003,SR003,Active,15-03-2025,9800000099,CT003
+R100,Siliguri Retail Store 100,Modern Trade,Wholesale Outlet,D004,SR004,Active,16-04-2025,9800000100,CT004
+R101,Asansol Retail Store 101,General Trade,Kirana,D005,SR005,Active,17-05-2025,9800000101,CT005
+R102,Malda Retail Store 102,Modern Trade,Supermarket,D006,SR006,Active,18-06-2025,9800000102,CT006
+R103,Kharagpur Retail Store 103,General Trade,Mini Mart,D001,SR007,Active,19-07-2025,9800000103,CT008
+R104,Bardhaman Retail Store 104,Modern Trade,Wholesale Outlet,D002,SR008,Active,20-08-2025,9800000104,CT007
+R105,Kolkata Retail Store 105,General Trade,Kirana,D003,SR009,Active,21-09-2025,9800000105,CT001
+R106,Howrah Retail Store 106,Modern Trade,Supermarket,D004,SR010,Active,22-10-2025,9800000106,CT002
+R107,Durgapur Retail Store 107,General Trade,Mini Mart,D005,SR011,Active,23-11-2025,9800000107,CT003
+R108,Siliguri Retail Store 108,Modern Trade,Wholesale Outlet,D006,SR012,Active,24-12-2025,9800000108,CT004
+R109,Asansol Retail Store 109,General Trade,Kirana,D001,SR001,Active,25-01-2025,9800000109,CT005
+R110,Malda Retail Store 110,Modern Trade,Supermarket,D002,SR002,Active,26-02-2025,9800000110,CT006
+R111,Kharagpur Retail Store 111,General Trade,Mini Mart,D003,SR003,Active,27-03-2025,9800000111,CT008
+R112,Bardhaman Retail Store 112,Modern Trade,Wholesale Outlet,D004,SR004,Active,28-04-2025,9800000112,CT007
+R113,Kolkata Retail Store 113,General Trade,Kirana,D005,SR005,Active,01-05-2025,9800000113,CT001
+R114,Howrah Retail Store 114,Modern Trade,Supermarket,D006,SR006,Active,02-06-2025,9800000114,CT002
+R115,Durgapur Retail Store 115,General Trade,Mini Mart,D001,SR007,Active,03-07-2025,9800000115,CT003
+R116,Siliguri Retail Store 116,Modern Trade,Wholesale Outlet,D002,SR008,Active,04-08-2025,9800000116,CT004
+R117,Asansol Retail Store 117,General Trade,Kirana,D003,SR009,Active,05-09-2025,9800000117,CT005
+R118,Malda Retail Store 118,Modern Trade,Supermarket,D004,SR010,Active,06-10-2025,9800000118,CT006
+R119,Kharagpur Retail Store 119,General Trade,Mini Mart,D005,SR011,Active,07-11-2025,9800000119,CT008
+R120,Bardhaman Retail Store 120,Modern Trade,Wholesale Outlet,D006,SR012,Active,08-12-2025,9800000120,CT007
+R121,Kolkata Retail Store 121,General Trade,Kirana,D001,SR001,Active,09-01-2025,9800000121,CT001
+R122,Howrah Retail Store 122,Modern Trade,Supermarket,D002,SR002,Active,10-02-2025,9800000122,CT002
+R123,Durgapur Retail Store 123,General Trade,Mini Mart,D003,SR003,Active,11-03-2025,9800000123,CT003
+R124,Siliguri Retail Store 124,Modern Trade,Wholesale Outlet,D004,SR004,Active,12-04-2025,9800000124,CT004
+R125,Asansol Retail Store 125,General Trade,Kirana,D005,SR005,Active,13-05-2025,9800000125,CT005
+R126,Malda Retail Store 126,Modern Trade,Supermarket,D006,SR006,Active,14-06-2025,9800000126,CT006
+R127,Kharagpur Retail Store 127,General Trade,Mini Mart,D001,SR007,Active,15-07-2025,9800000127,CT008
+R128,Bardhaman Retail Store 128,Modern Trade,Wholesale Outlet,D002,SR008,Active,16-08-2025,9800000128,CT007
+R129,Kolkata Retail Store 129,General Trade,Kirana,D003,SR009,Active,17-09-2025,9800000129,CT001
+R130,Howrah Retail Store 130,Modern Trade,Supermarket,D004,SR010,Active,18-10-2025,9800000130,CT002
+R131,Durgapur Retail Store 131,General Trade,Mini Mart,D005,SR011,Active,19-11-2025,9800000131,CT003
+R132,Siliguri Retail Store 132,Modern Trade,Wholesale Outlet,D006,SR012,Active,20-12-2025,9800000132,CT004
+R133,Asansol Retail Store 133,General Trade,Kirana,D001,SR001,Active,21-01-2025,9800000133,CT005
+R134,Malda Retail Store 134,Modern Trade,Supermarket,D002,SR002,Active,22-02-2025,9800000134,CT006
+R135,Kharagpur Retail Store 135,General Trade,Mini Mart,D003,SR003,Active,23-03-2025,9800000135,CT008

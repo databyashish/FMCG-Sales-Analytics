@@ -1,0 +1,5 @@
+let
+    Source = Excel.CurrentWorkbook(){[Name="City_Master"]}[Content],
+    #"Set Final Data Types" = Table.TransformColumnTypes(Source,{{"CityID", type text}, {"City", type text}, {"District", type text}, {"State", type text}, {"PinCode", type text}})
+in
+    #"Set Final Data Types"

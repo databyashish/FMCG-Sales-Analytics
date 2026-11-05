@@ -1,0 +1,13 @@
+﻿SalesRepID,SalesRepName,Village,District,State,MobileNumber,Email,JoiningDate,SalesRepStatus
+SR001,Ashish Kumar,Badheya,Siwan,Bihar,9876500001,ashish.k@nutriflow.com,10-01-2022,Active
+SR002,Ritik Yadav,Badheya,Siwan,Bihar,9876500002,ritik.y@nutriflow.com,15-02-2022,Active
+SR003,Ashish Ojha,Badheya,Siwan,Bihar,9876500003,ashish.o@nutriflow.com,08-03-2022,Active
+SR004,Shubham Srivastava,Badheya,Siwan,Bihar,9876500004,shubham.s@nutriflow.com,12-04-2022,Active
+SR005,Happy Yadav,Badheya,Siwan,Bihar,9876500005,happy.y@nutriflow.com,20-05-2022,Active
+SR006,Raj Sharma,Badheya,Siwan,Bihar,9876500006,raj.s@nutriflow.com,18-06-2022,Active
+SR007,Prince Yadav,Badheya,Siwan,Bihar,9876500007,prince.y@nutriflow.com,22-07-2022,Active
+SR008,Vishal Srivastava,Badheya,Siwan,Bihar,9876500008,vishal.s@nutriflow.com,16-08-2022,Active
+SR009,Deepak Sharma,Badheya,Siwan,Bihar,9876500009,deepak.s@nutriflow.com,05-09-2022,Active
+SR010,Kishan Ojha,Badheya,Siwan,Bihar,9876500010,kishan.o@nutriflow.com,11-10-2022,Active
+SR011,Ravi Ojha,Badheya,Siwan,Bihar,9876500011,ravi.o@nutriflow.com,09-11-2022,Active
+SR012,Lalit Yadav,Badheya,Siwan,Bihar,9876500012,lalit.y@nutriflow.com,01-12-2022,Active

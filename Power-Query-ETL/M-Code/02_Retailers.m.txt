@@ -1,0 +1,10 @@
+let
+    Source = Excel.Workbook(File.Contents("C:\Users\ashis\FMCG-Sales-Analytics\Data\Raw\03_Retailers_Master.xlsx"), null, true),
+    #"03_Retailers_Sheet" = Source{[Item="03_Retailers",Kind="Sheet"]}[Data],
+    #"Promoted Headers" = Table.PromoteHeaders(#"03_Retailers_Sheet", [PromoteAllScalars=true]),
+    #"Merged City_Master" = Table.NestedJoin(#"Promoted Headers", {"City"}, City_Master, {"City"}, "City_Master", JoinKind.LeftOuter),
+    #"Removed Pincode" = Table.RemoveColumns(#"Merged City_Master",{"Pincode"}),
+    #"Expanded City_Master" = Table.ExpandTableColumn(#"Removed Pincode", "City_Master", {"CityID", "PinCode"}, {"CityID", "PinCode"}),
+    #"Set Final Data Types" = Table.TransformColumnTypes(#"Expanded City_Master",{{"MobileNumber", type text}, {"RetailerID", type text}, {"RetailerName", type text}, {"Channel", type text}, {"OutletType", type text}, {"City", type text}, {"District", type text}, {"State", type text}, {"DistributorID", type text}, {"SalesRepID", type text}, {"PinCode", type text}, {"Status", type text}, {"CreatedDate", type date}})
+in
+    #"Set Final Data Types"
